@@ -1,4 +1,1655 @@
 {
-  "initialized": false,
-  "known_apps": {}
+  "initialized": true,
+  "known_apps": {
+    "10": {
+      "name": "Counter-Strike",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "30": {
+      "name": "Day of Defeat",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "40": {
+      "name": "Deathmatch Classic",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "60": {
+      "name": "Ricochet",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "80": {
+      "name": "Counter-Strike: Condition Zero",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "100": {
+      "name": "Counter-Strike: Condition Zero Deleted Scenes",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "240": {
+      "name": "Counter-Strike: Source",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "300": {
+      "name": "Day of Defeat: Source",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "320": {
+      "name": "Half-Life 2: Deathmatch",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "550": {
+      "name": "Left 4 Dead 2",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "570": {
+      "name": "Dota 2",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "620": {
+      "name": "Portal 2",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "730": {
+      "name": "Counter-Strike 2",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Alex"
+      ]
+    },
+    "3830": {
+      "name": "Psychonauts",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "3910": {
+      "name": "Sid Meier's Civilization III: Complete",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "4570": {
+      "name": "Warhammer 40,000: Dawn of War - Anniversary Edition",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "4580": {
+      "name": "Warhammer 40,000: Dawn of War - Dark Crusade",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "4700": {
+      "name": "Total War: MEDIEVAL II - Definitive Edition",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "6800": {
+      "name": "Commandos: Behind Enemy Lines",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "6810": {
+      "name": "Commandos: Beyond the Call of Duty",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "6830": {
+      "name": "Commandos 2: Men of Courage",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "6840": {
+      "name": "Commandos 3: Destination Berlin",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "9310": {
+      "name": "Warhammer 40,000: Dawn of War - Winter Assault",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "9450": {
+      "name": "Warhammer 40,000: Dawn of War - Soulstorm",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "10150": {
+      "name": "Prototype",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "15170": {
+      "name": "Heroes of Might & Magic V",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "15620": {
+      "name": "Warhammer 40,000: Dawn of War II - Anniversary Edition",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "15700": {
+      "name": "Oddworld: Abe's Oddysee",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "20570": {
+      "name": "Warhammer 40,000: Dawn of War II - Chaos Rising",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "22380": {
+      "name": "Fallout: New Vegas",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "28050": {
+      "name": "Deus Ex: Human Revolution",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "34330": {
+      "name": "Total War: SHOGUN 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "35130": {
+      "name": "Lara Croft and the Guardian of Light",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "38400": {
+      "name": "Fallout",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Alex",
+        "Reina"
+      ]
+    },
+    "40100": {
+      "name": "Supreme Commander 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "43110": {
+      "name": "Metro 2033",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "43160": {
+      "name": "Metro: Last Light Complete Edition",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "44350": {
+      "name": "GRID 2",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "48700": {
+      "name": "Mount & Blade: Warband",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "49520": {
+      "name": "Borderlands 2",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "50300": {
+      "name": "Spec Ops: The Line",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "55100": {
+      "name": "Homefront",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "55150": {
+      "name": "Warhammer 40,000: Space Marine - Anniversary Edition",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "56400": {
+      "name": "Warhammer 40,000: Dawn of War II - Retribution",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "57300": {
+      "name": "Amnesia: The Dark Descent",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "63380": {
+      "name": "Sniper Elite V2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "65930": {
+      "name": "The Bureau: XCOM Declassified",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "71340": {
+      "name": "Sonic Generations",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "105600": {
+      "name": "Terraria",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "108200": {
+      "name": "Ticket to Ride",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "108600": {
+      "name": "Project Zomboid",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "113020": {
+      "name": "Monaco",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "115320": {
+      "name": "PROTOTYPE 2",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "202170": {
+      "name": "Sleeping Dogs™",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "204100": {
+      "name": "Max Payne 3",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "204880": {
+      "name": "Sins of a Solar Empire: Rebellion",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "209080": {
+      "name": "Guns of Icarus Online",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "210770": {
+      "name": "Sanctum 2",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "213610": {
+      "name": "Sonic Adventure™ 2",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "213850": {
+      "name": "Magic 2014",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "214340": {
+      "name": "Deponia",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "214510": {
+      "name": "LEGO® The Lord of the Rings™",
+      "owners": [
+        "Dani",
+        "Mario"
+      ]
+    },
+    "214950": {
+      "name": "Total War: ROME II - Emperor Edition",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "218620": {
+      "name": "PAYDAY 2",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "221040": {
+      "name": "Resident Evil 6",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "221100": {
+      "name": "DayZ",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "222880": {
+      "name": "Insurgency",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "225260": {
+      "name": "Brütal Legend",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "226840": {
+      "name": "Age of Wonders III",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "231430": {
+      "name": "Company of Heroes 2",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "232890": {
+      "name": "Stronghold Crusader 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "235460": {
+      "name": "METAL GEAR RISING: REVENGEANCE",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "235540": {
+      "name": "Warhammer: End Times - Vermintide",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "236850": {
+      "name": "Europa Universalis IV",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "238320": {
+      "name": "Outlast",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "239140": {
+      "name": "Dying Light",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "239200": {
+      "name": "Amnesia: A Machine for Pigs",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "250900": {
+      "name": "The Binding of Isaac: Rebirth",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "252410": {
+      "name": "SteamWorld Dig",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "252490": {
+      "name": "Rust",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "261550": {
+      "name": "Mount & Blade II: Bannerlord",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "262060": {
+      "name": "Darkest Dungeon®",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "265550": {
+      "name": "Dead Rising 3",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "265590": {
+      "name": "The Red Solstice",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "268500": {
+      "name": "XCOM 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "289690": {
+      "name": "Lara Croft and the Temple of Osiris",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "292030": {
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "294100": {
+      "name": "RimWorld",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "304240": {
+      "name": "Resident Evil",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "304390": {
+      "name": "FOR HONOR",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "308040": {
+      "name": "Back to Bed",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "318600": {
+      "name": "The Flame in the Flood",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "322040": {
+      "name": "Cooking Academy Fire and Knives",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "325610": {
+      "name": "Total War: ATTILA",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "329050": {
+      "name": "Devil May Cry 4 Special Edition",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "346110": {
+      "name": "ARK: Survival Evolved",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "359550": {
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "359870": {
+      "name": "FINAL FANTASY X/X-2 HD Remaster",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "364360": {
+      "name": "Total War: WARHAMMER",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "368420": {
+      "name": "Mirage: Arcane Warfare",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "374320": {
+      "name": "DARK SOULS™ III",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "377160": {
+      "name": "Fallout 4",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "377840": {
+      "name": "FINAL FANTASY IX",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "379720": {
+      "name": "DOOM",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "391720": {
+      "name": "Layers of Fear (2016)",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "393380": {
+      "name": "Squad",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "407530": {
+      "name": "ARK: Survival Of The Fittest",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "412020": {
+      "name": "Metro Exodus",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "413150": {
+      "name": "Stardew Valley",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "413410": {
+      "name": "Danganronpa: Trigger Happy Havoc",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "413420": {
+      "name": "Danganronpa 2: Goodbye Despair",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "418370": {
+      "name": "Resident Evil 7 Biohazard",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "424370": {
+      "name": "Wolcen: Lords of Mayhem",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "424840": {
+      "name": "Little Nightmares",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "431960": {
+      "name": "Wallpaper Engine",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Alex",
+        "Reina"
+      ]
+    },
+    "435150": {
+      "name": "Divinity: Original Sin 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "464920": {
+      "name": "Surviving Mars",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "489520": {
+      "name": "Minion Masters",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "489630": {
+      "name": "Warhammer 40,000: Gladius - Relics of War",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "489830": {
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "owners": [
+        "Alex",
+        "Reina"
+      ]
+    },
+    "513710": {
+      "name": "SCUM",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "524220": {
+      "name": "NieR:Automata™",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "552500": {
+      "name": "Warhammer: Vermintide 2",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "553850": {
+      "name": "HELLDIVERS™ 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "567730": {
+      "name": "Merry Snowballs",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "578080": {
+      "name": "PUBG: BATTLEGROUNDS",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "582010": {
+      "name": "Monster Hunter: World",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "582660": {
+      "name": "Black Desert",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Alex"
+      ]
+    },
+    "594570": {
+      "name": "Total War: WARHAMMER II",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "594650": {
+      "name": "Hunt: Showdown 1896",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "595520": {
+      "name": "FINAL FANTASY XII THE ZODIAC AGE",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "599140": {
+      "name": "Graveyard Keeper",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "601150": {
+      "name": "Devil May Cry 5",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "606150": {
+      "name": "Moonlighter",
+      "owners": [
+        "Dani",
+        "Reina"
+      ]
+    },
+    "613830": {
+      "name": "CHRONO TRIGGER",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "616560": {
+      "name": "Ultimate Epic Battle Simulator",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "623990": {
+      "name": "Tom Clancy's Rainbow Six Siege - Test Server",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "625960": {
+      "name": "Stoneshard",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "629760": {
+      "name": "MORDHAU",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "631510": {
+      "name": "Devil May Cry HD Collection",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "637650": {
+      "name": "FINAL FANTASY XV WINDOWS EDITION",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "638970": {
+      "name": "Yakuza 0",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "644930": {
+      "name": "They Are Billions",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "654310": {
+      "name": "For Honor - Public Test",
+      "owners": [
+        "Dani",
+        "Alex"
+      ]
+    },
+    "671860": {
+      "name": "BattleBit Remastered",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "678950": {
+      "name": "DRAGON BALL FighterZ",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "680360": {
+      "name": "Regions Of Ruin",
+      "owners": [
+        "Dani",
+        "Mario"
+      ]
+    },
+    "738520": {
+      "name": "Breathedge",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "755500": {
+      "name": "ONE PIECE World Seeker",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "755980": {
+      "name": "DEPLOYMENT",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "770720": {
+      "name": "Hunt: Showdown 1896 (Test Server)",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "774361": {
+      "name": "Blasphemous",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "774941": {
+      "name": "Squad - Public Testing",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "787480": {
+      "name": "Phoenix Wright: Ace Attorney Trilogy",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "812140": {
+      "name": "Assassin's Creed Odyssey",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "814380": {
+      "name": "Sekiro™: Shadows Die Twice",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "851850": {
+      "name": "DRAGON BALL Z: KAKAROT",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "921570": {
+      "name": "OCTOPATH TRAVELER",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "960990": {
+      "name": "Beyond: Two Souls",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "990080": {
+      "name": "Hogwarts Legacy",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "1026680": {
+      "name": "FINAL FANTASY VIII - REMASTERED",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1063730": {
+      "name": "New World: Aeternum",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "1086940": {
+      "name": "Baldur's Gate 3",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "1089090": {
+      "name": "ONE PIECE: PIRATE WARRIORS 4",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1091500": {
+      "name": "Cyberpunk 2077",
+      "owners": [
+        "Mario",
+        "Reina"
+      ]
+    },
+    "1105510": {
+      "name": "Yakuza 5 Remastered",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1113000": {
+      "name": "Persona 4 Golden",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1113560": {
+      "name": "NieR Replicant ver.1.22474487139...",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1142710": {
+      "name": "Total War: WARHAMMER III",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1144200": {
+      "name": "Ready or Not",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1151340": {
+      "name": "Fallout 76",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1158310": {
+      "name": "Crusader Kings III",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1172380": {
+      "name": "STAR WARS Jedi: Fallen Order™",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1173810": {
+      "name": "FINAL FANTASY V",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1174180": {
+      "name": "Red Dead Redemption 2",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1180660": {
+      "name": "Tell Me Why",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1202130": {
+      "name": "Starship Troopers: Terran Command",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1235140": {
+      "name": "Yakuza: Like a Dragon",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1237320": {
+      "name": "Sonic Frontiers",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1238810": {
+      "name": "Battlefield™ V",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1244090": {
+      "name": "Sea of Stars: Sunset Edition",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1245620": {
+      "name": "ELDEN RING",
+      "owners": [
+        "Mario",
+        "Alex",
+        "Reina"
+      ]
+    },
+    "1282100": {
+      "name": "Remnant II",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1295510": {
+      "name": "DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1371980": {
+      "name": "No Rest for the Wicked",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1382330": {
+      "name": "Persona 5 Strikers",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1388590": {
+      "name": "Yakuza 6: The Song of Life",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1422450": {
+      "name": "Deadlock",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1432100": {
+      "name": "The Bookwalker",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1446650": {
+      "name": "BRAVELY DEFAULT II",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1449560": {
+      "name": "Metro Exodus Enhanced Edition",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1462040": {
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1490890": {
+      "name": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1544020": {
+      "name": "The Callisto Protocol",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1548850": {
+      "name": "Six Days in Fallujah",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1593500": {
+      "name": "God of War",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "1599340": {
+      "name": "Lost Ark",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "1604030": {
+      "name": "V Rising",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1627720": {
+      "name": "Lies of P",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1659420": {
+      "name": "UNCHARTED™: Legacy of Thieves Collection",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1687950": {
+      "name": "Persona 5 Royal",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1712840": {
+      "name": "Tiny Tina's Assault on Dragon Keep: A Wonderlands One-shot Adventure",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1771300": {
+      "name": "Kingdom Come: Deliverance II",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1782120": {
+      "name": "ZERO Sievert",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1789480": {
+      "name": "Marauders",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1790600": {
+      "name": "DRAGON BALL: Sparking! ZERO",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Reina"
+      ]
+    },
+    "1794680": {
+      "name": "Vampire Survivors",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1808500": {
+      "name": "ARC Raiders",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "1809700": {
+      "name": "Persona 3 Portable",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1850510": {
+      "name": "TRIANGLE STRATEGY",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1875580": {
+      "name": "Mina the Hollower",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1875830": {
+      "name": "Shin Megami Tensei V: Vengeance",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1895880": {
+      "name": "Ratchet & Clank: Rift Apart",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "1938090": {
+      "name": "Call of Duty®",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "1952120": {
+      "name": "Street Fighter™ 6 - Open Beta",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "1971650": {
+      "name": "OCTOPATH TRAVELER II",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2001120": {
+      "name": "Split Fiction",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2050650": {
+      "name": "Resident Evil 4",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2072450": {
+      "name": "Like a Dragon: Infinite Wealth",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2075800": {
+      "name": "STAR WARS Zero Company™",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2076040": {
+      "name": "THE FINALS PLAYTEST",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2096600": {
+      "name": "Crysis 2 Remastered",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "2114740": {
+      "name": "Blasphemous 2",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2149010": {
+      "name": "Little Nightmares Enhanced Edition",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2161700": {
+      "name": "Persona 3 Reload",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2172010": {
+      "name": "Until Dawn™",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2183900": {
+      "name": "Warhammer 40,000: Space Marine 2",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2215430": {
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2218750": {
+      "name": "Halls of Torment",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "2272360": {
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "2322010": {
+      "name": "God of War Ragnarök",
+      "owners": [
+        "Mario",
+        "Reina"
+      ]
+    },
+    "2352620": {
+      "name": "Fellowship",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2358720": {
+      "name": "Black Myth: Wukong",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2375550": {
+      "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2427520": {
+      "name": "ARC Raiders Playtest",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2429640": {
+      "name": "Throne and Liberty",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2440380": {
+      "name": "Megaloot",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2499860": {
+      "name": "DRAGON QUEST VII Reimagined",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2515020": {
+      "name": "FINAL FANTASY XVI",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2552430": {
+      "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2552450": {
+      "name": "KINGDOM HEARTS III + Re Mind (DLC)",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2592160": {
+      "name": "Dispatch",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2623090": {
+      "name": "Battle Simulator: Counter Stickman",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "2679460": {
+      "name": "Metaphor: ReFantazio",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2694490": {
+      "name": "Path of Exile 2",
+      "owners": [
+        "Dani",
+        "Mario",
+        "Alex"
+      ]
+    },
+    "2701660": {
+      "name": "DRAGON QUEST III HD-2D Remake",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2709440": {
+      "name": "Delta Force Alpha Test",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "2749950": {
+      "name": "Esports Manager 2026",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "2799860": {
+      "name": "INAZUMA ELEVEN: Victory Road",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2807960": {
+      "name": "Battlefield™ 6",
+      "owners": [
+        "Dani",
+        "Mario"
+      ]
+    },
+    "2893570": {
+      "name": "DRAGON QUEST I & II HD-2D Remake",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2903950": {
+      "name": "Master Detective Archives: RAIN CODE Plus",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "2909400": {
+      "name": "FINAL FANTASY VII REBIRTH",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "3081410": {
+      "name": "Battlefield™ 6 Open Beta",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "3159330": {
+      "name": "Assassin's Creed Shadows",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "3167020": {
+      "name": "Escape From Duckov",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "3321460": {
+      "name": "Crimson Desert Enhanced",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "3337380": {
+      "name": "Tabletop Tavern",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "3357650": {
+      "name": "PRAGMATA",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "3405340": {
+      "name": "Megabonk",
+      "owners": [
+        "Mario",
+        "Alex"
+      ]
+    },
+    "3489700": {
+      "name": "Stellar Blade™",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "3556750": {
+      "name": "Warhammer 40,000: Dawn of War - Definitive Edition",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "3595230": {
+      "name": "Call of Duty®: Modern Warfare® II",
+      "owners": [
+        "Alex"
+      ]
+    },
+    "3643930": {
+      "name": "March of Giants Playtest",
+      "owners": [
+        "Dani"
+      ]
+    },
+    "3751260": {
+      "name": "The Blood of Dawnwalker",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "3764200": {
+      "name": "Resident Evil Requiem",
+      "owners": [
+        "Reina"
+      ]
+    },
+    "4078430": {
+      "name": "STAR WARS: Galactic Racer™",
+      "owners": [
+        "Mario"
+      ]
+    },
+    "4231820": {
+      "name": "Castlevania: Belmont's Curse",
+      "owners": [
+        "Reina"
+      ]
+    }
+  }
 }
