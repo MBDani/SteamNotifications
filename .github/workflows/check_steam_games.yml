@@ -1,8 +1,6 @@
 name: Check Steam Family Games
 
 on:
-  schedule:
-    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
