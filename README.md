@@ -1,6 +1,6 @@
 # Steam Family Notifier
 
-Monitoriza automáticamente cada 30 minutos las bibliotecas de Steam de los miembros de tu grupo familiar mediante GitHub Actions y envía **un único correo HTML** cuando aparecen juegos nuevos en el pool global de la familia (ya sea por compra, por oferta reclamada a 0 € o al añadir un nuevo miembro).
+Monitoriza automáticamente cada 6 horas las bibliotecas de Steam de los miembros de tu grupo familiar mediante GitHub Actions y envía **un único correo HTML** cuando aparecen juegos nuevos en el pool global de la familia (ya sea por compra, por oferta reclamada a 0 € o al añadir un nuevo miembro).
 
 ## Características principales
 
@@ -71,7 +71,7 @@ En tu repositorio de GitHub, ve a **Settings → Secrets and variables → Actio
 1. Sube el proyecto a tu repositorio de GitHub.
 2. Ve a la pestaña **Actions** → **Check Steam Family Games** → **Run workflow**.
 3. En esta primera ejecución, el script rellenará `games_cache.json` con las bibliotecas actuales, cambiará `"initialized": true`, hará commit automático y **no enviará ningún correo**.
-4. A partir de entonces, el workflow se ejecutará automáticamente cada 30 minutos (`*/30 * * * *`).
+4. A partir de entonces, el workflow se ejecutará automáticamente cada 6 horas (`0 */6 * * *`).
 
 ---
 
