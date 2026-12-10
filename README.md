@@ -1,6 +1,6 @@
 # Steam Family Notifier
 
-Monitoriza automáticamente cada 6 horas las bibliotecas de Steam de los miembros de tu grupo familiar mediante GitHub Actions y envía **un único correo HTML** cuando aparecen juegos nuevos en el pool global de la familia (ya sea por compra, por oferta reclamada a 0 € o al añadir un nuevo miembro).
+Monitoriza automáticamente cada 6 horas las bibliotecas de Steam de los miembros de tu grupo familiar mediante GitHub Actions (disparado de forma puntual desde [cron-job.org](https://cron-job.org/) vía `workflow_dispatch`) y envía **un único correo HTML** cuando aparecen juegos nuevos en el pool global de la familia (ya sea por compra, por oferta reclamada a 0 € o al añadir un nuevo miembro).
 
 ## Características principales
 
@@ -66,12 +66,31 @@ En tu repositorio de GitHub, ve a **Settings → Secrets and variables → Actio
 
 ---
 
-## 4. Primera ejecución
+## 4. Primera ejecución y automatización con cron-job.org
 
+### Primera ejecución (inicialización)
 1. Sube el proyecto a tu repositorio de GitHub.
 2. Ve a la pestaña **Actions** → **Check Steam Family Games** → **Run workflow**.
 3. En esta primera ejecución, el script rellenará `games_cache.json` con las bibliotecas actuales, cambiará `"initialized": true`, hará commit automático y **no enviará ningún correo**.
-4. A partir de entonces, el workflow se ejecutará automáticamente cada 6 horas (`0 */6 * * *`).
+
+### Ejecución automática cada 6 horas (cron-job.org)
+El workflow `.github/workflows/check_steam_games.yml` utiliza únicamente `workflow_dispatch` en lugar del `schedule` nativo de GitHub Actions (que puede sufrir retrasos o no dispararse en repositorios privados/bajo carga). La programación cada 6 horas se gestiona desde [cron-job.org](https://cron-job.org/):
+
+1. **Token de GitHub:**
+   - Crea un **Personal Access Token** en GitHub (*Fine-grained* limitado a este repositorio con permiso **Actions: Read and write**, o *Classic* con permiso `workflow` si prefieres que no caduque).
+2. **Configuración del Cronjob en `cron-job.org`:**
+   - **URL:** `https://api.github.com/repos/MBDani/SteamNotifications/actions/workflows/check_steam_games.yml/dispatches`
+   - **Execution schedule:** cada **6 horas** (4 ejecuciones/día).
+   - **Request method (pestaña Advanced):** `POST`
+   - **Headers (pestaña Advanced):**
+     - `Authorization`: `Bearer <TU_TOKEN_DE_GITHUB>`
+     - `Accept`: `application/vnd.github+json`
+     - `Content-Type`: `application/json`
+   - **Request body (pestaña Advanced):**
+     ```json
+     {"ref":"main"}
+     ```
+3. **Mantenimiento:** Si usaste un *Fine-grained token*, recuerda renovarlo antes de su fecha de expiración (GitHub avisa por correo) y actualizar el header `Authorization` en `cron-job.org`. Si la llamada devuelve `204 No Content`, el disparo es correcto.
 
 ---
 
